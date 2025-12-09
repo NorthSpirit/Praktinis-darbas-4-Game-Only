@@ -1,0 +1,129 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+  <title>Grand Menu Service - Home</title>
+  <meta charset="utf-8">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link id="themeCSS" rel="stylesheet" href="GMSStyleAndColours.css">
+  <link id="themeCSSAlt" rel="stylesheet" href="GMSStyleAndColoursAlt.css" disabled>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html,
+    body {
+      height: 100%;
+    }
+
+    :root {
+      font-family: 'Lora', serif;
+    }
+
+    a {
+      color: inherit;
+    }
+  </style>
+</head>
+
+
+
+<body>
+  <!-- Body Start -->
+  <div id="top" class="min-h-screen flex flex-col gms-dark-bg">
+
+    <!-- Header -->
+    <header class="gms-dark-bg gms-light-text p-2 shadow-md">
+      <div class="container mx-auto">
+        <h1 class="gms-title-text lg:text-4xl sm:text-3xl font-bold mb-1 flex items-center justify-center">
+          The Grand
+          <img src="images/TWS_logo.png" alt="Logo" class="
+          hidden
+          md:inline-block 
+          md:h-24 md:w-auto
+          lg:h-32 lg:w-auto
+          mx-2 rounded-full
+        " onerror="this.onerror=null; this.src='https://placehold.co/32x32/ffffff/000000?text=GMS';">
+          Menu Service
+        </h1>
+        <p id="extra" class="text-sm opacity-90 text-center gms-demo-accent-text">
+          Enjoy our game!
+        </p>
+      </div>
+    </header>
+
+    <!-- Main Menu -->
+    <nav id="menu" class="border-b-4 gms-border-dark uppercase font-bold sticky top-0 z-50 flex gms-content-bg">
+
+      <!-- Menu Wide -->
+      <ul id="menu-items" class="
+          flex 
+          list-none m-0 w-full 
+          justify-center
+          text-center
+          ">
+
+        <li class="border gms-border-medium w-full md:flex-1">
+          <a href="home.html" id="MHome"
+            class="block py-1 text-center gms-content-bg gms-dark-text mobile-nav-link gms-hover-bg-light">
+            Back
+          </a>
+        </li>
+
+        <li class="border gms-border-medium w-full md:flex-1">
+          <a href="#" id="MColour"
+            class="block py-1 text-center gms-content-bg gms-dark-text mobile-nav-link gms-hover-bg-light whitespace-nowrap">Palette
+            Swap</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Content -->
+    <main class="flex-1 p-6 gms-content-bg gms-dark-text">
+
+      <h2 class="text-2xl font-bold mb-2 gms-strong-text text-center">
+        Welcome to The Nutrition Game!
+      </h2>
+
+      <div id="gametask" class="font-bold text-lg text-center border-b-2 gms-border-medium mb-2 pb-1">
+        <span>Hello, your goal is to pick a food item with </span>
+        <span id="mostleast">most/least </span>
+        <span id="quality">placeholder </span>
+        <span>out of the provided items.</span>
+        <span id="rounds">rounds-number</span>
+        <span>rounds remaining. </span>
+
+        <br>
+
+        <span>Your best score is </span>
+        <span id="bscore">placeholder</span>
+
+        <br>
+
+        <span>Current score is </span>
+        <span id="cscore">placeholder</span>
+
+      </div>
+
+      <div id="gamescreen" class="flex flex-wrap justify-center gap-4 p-4">
+
+
+      </div>
+
+      <div id="extraText" class="border-t-2 gms-border-medium">
+
+      </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="gms-dark-bg gms-light-text p-4 text-center gms-accent-text">
+      <p>&copy; 2025 Mantas K. J. "NorthSpirt for ya'll"</p>
+    </footer>
+  </div>
+
+  <script src="scripts/colour_swap.js"></script>
+
+  <script src="scripts/food_game.js"></script>
+
+</body>
+
+</html>

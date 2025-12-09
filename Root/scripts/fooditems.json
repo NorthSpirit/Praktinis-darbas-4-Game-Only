@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Apple",
+    "image": "images/game/apple.jpg",
+    "carbs": 14,
+    "protein": 0,
+    "fat": 0,
+    "sugar": 10,
+    "sodium": 1
+  },
+  {
+    "name": "Chicken Breast",
+    "image": "images/game/chicken.jpg",
+    "carbs": 0,
+    "protein": 31,
+    "fat": 4,
+    "sugar": 0,
+    "sodium": 75
+  },
+  {
+    "name": "White Rice (cooked)",
+    "image": "images/game/rice.jpg",
+    "carbs": 28,
+    "protein": 3,
+    "fat": 0,
+    "sugar": 0,
+    "sodium": 1
+  },
+  {
+    "name": "Avocado",
+    "image": "images/game/avocado.jpg",
+    "carbs": 9,
+    "protein": 2,
+    "fat": 15,
+    "sugar": 0,
+    "sodium": 7
+  },
+  {
+    "name": "Sugar Donut",
+    "image": "images/game/donut.jpg",
+    "carbs": 35,
+    "protein": 4,
+    "fat": 15,
+    "sugar": 15,
+    "sodium": 200
+  },
+  {
+    "name": "Banana",
+    "image": "images/game/banana.jpg",
+    "carbs": 23,
+    "protein": 1,
+    "fat": 0,
+    "sugar": 12,
+    "sodium": 1
+  },
+  {
+    "name": "Carrot",
+    "image": "images/game/carrot.jpg",
+    "carbs": 10,
+    "protein": 1,
+    "fat": 0,
+    "sugar": 5,
+    "sodium": 69
+  },
+  {
+    "name": "Broccoli",
+    "image": "images/game/broccoli.jpg",
+    "carbs": 7,
+    "protein": 3,
+    "fat": 0,
+    "sugar": 1,
+    "sodium": 33
+  },
+  {
+    "name": "Salmon",
+    "image": "images/game/salmon.jpg",
+    "carbs": 0,
+    "protein": 20,
+    "fat": 13,
+    "sugar": 0,
+    "sodium": 59
+  },
+  {
+    "name": "Cheddar Cheese",
+    "image": "images/game/cheese.jpg",
+    "carbs": 1,
+    "protein": 25,
+    "fat": 33,
+    "sugar": 0,
+    "sodium": 620
+  },
+  {
+    "name": "Whole Wheat Bread",
+    "image": "images/game/bread.jpg",
+    "carbs": 43,
+    "protein": 9,
+    "fat": 4,
+    "sugar": 6,
+    "sodium": 240
+  },
+  {
+    "name": "Orange Juice",
+    "image": "images/game/orange_juice.jpg",
+    "carbs": 10,
+    "protein": 1,
+    "fat": 0,
+    "sugar": 8,
+    "sodium": 1
+  },
+  {
+    "name": "French Fries",
+    "image": "images/game/fries.jpg",
+    "carbs": 35,
+    "protein": 3,
+    "fat": 15,
+    "sugar": 0,
+    "sodium": 210
+  },
+  {
+    "name": "Yogurt (plain)",
+    "image": "images/game/yogurt.jpg",
+    "carbs": 4,
+    "protein": 10,
+    "fat": 4,
+    "sugar": 4,
+    "sodium": 46
+  },
+  {
+    "name": "Peanut Butter",
+    "image": "images/game/peanut_butter.jpg",
+    "carbs": 20,
+    "protein": 25,
+    "fat": 50,
+    "sugar": 6,
+    "sodium": 400
+  },
+  {
+    "name": "Strawberries",
+    "image": "images/game/strawberries.jpg",
+    "carbs": 8,
+    "protein": 1,
+    "fat": 0,
+    "sugar": 4,
+    "sodium": 1
+  },
+  {
+    "name": "Egg (boiled)",
+    "image": "images/game/egg.jpg",
+    "carbs": 1,
+    "protein": 13,
+    "fat": 11,
+    "sugar": 1,
+    "sodium": 124
+  },
+  {
+    "name": "Spinach",
+    "image": "images/game/spinach.jpg",
+    "carbs": 4,
+    "protein": 3,
+    "fat": 0,
+    "sugar": 0,
+    "sodium": 79
+  },
+  {
+    "name": "Chocolate Bar",
+    "image": "images/game/chocolate.jpg",
+    "carbs": 60,
+    "protein": 4,
+    "fat": 30,
+    "sugar": 55,
+    "sodium": 20
+  },
+  {
+    "name": "Pizza Slice",
+    "image": "images/game/pizza.jpg",
+    "carbs": 36,
+    "protein": 12,
+    "fat": 12,
+    "sugar": 4,
+    "sodium": 640
+  }
+]
