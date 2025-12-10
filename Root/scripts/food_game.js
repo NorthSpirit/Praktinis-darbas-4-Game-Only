@@ -138,6 +138,13 @@ function updateDisplay() {
     if (cscoreEl) cscoreEl.textContent = currentScore;
     if (bscoreEl) bscoreEl.textContent = getBestScore();
     if (roundsEl) roundsEl.textContent = `${maxRounds - currentRound + 1}`;
+    if (roundsEl) {
+        if (currentRound > maxRounds) {
+            roundsEl.textContent = `0`;
+        } else {
+            roundsEl.textContent = `${maxRounds - currentRound}`;
+        }
+    }
 
     if (currentQuestion) {
         if (mostleastEl) mostleastEl.textContent = currentQuestion.comparison;
@@ -155,11 +162,11 @@ function generateSingleOption(foodItem, clickHandler) {
 
     const buttonElement = document.createElement("button");
 
-    buttonElement.className = "game-option-card flex flex-col items-center p-4 border gms-border-medium rounded-lg shadow-md w-[45%] sm:w-1/5 lg:w-1/5 hover:bg-green-400";
+    buttonElement.className = "game-option-card flex flex-col items-center p-2 md:p-4 border gms-border-medium rounded-lg shadow-md w-[45%] sm:w-1/5 lg:w-1/5 hover:bg-[#c9e629]";
 
     buttonElement.innerHTML = `
         <img src="${foodItem.image}" alt="Image of ${foodItem.name}" 
-             class="w-24 h-24 object-cover rounded-3xl mb-2 border gms-border-medium">
+             class="w-16 h-16 md:w-24 md:h-24 object-cover rounded-3xl mb-2 border gms-border-medium">
         <span class="font-semibold text-center">${foodItem.name}</span>
     `;
 
@@ -214,16 +221,19 @@ function handleGuess(choice) {
     } else {
         const readableProp = currentQuestion.readableString;
         const correctValue = correctAnswer[currentQuestion.property];
-        message = `Incorrect. The ${currentQuestion.comparison} ${readableProp} was ${correctAnswer.name} (${correctValue} units).`;
+        const guessValue = choice[currentQuestion.property];
+        message = `Incorrect. The ${currentQuestion.comparison} ${readableProp} was ${correctAnswer.name} (${correctValue} units).\n`;
+        message += `Your guess, ${choice.name}, had ${guessValue} units.`;
     }
 
+    updateDisplay();
     updateExtraText(message, isCorrect);
 
     if (currentRound < maxRounds) {
         currentRound++;
-        setTimeout(startNewRound, 1500);
+        setTimeout(startNewRound, 2000);
     } else {
-        setTimeout(endGame, 1500);
+        setTimeout(endGame, 2000);
     }
 }
 
